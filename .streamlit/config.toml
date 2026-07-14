@@ -1,0 +1,12 @@
+# Pulse / OP Lens theme — light base so Streamlit's own widgets
+# (date pickers, tooltips, toggles) match the design system before
+# the CSS in ui/styles.py refines them.
+[theme]
+base = "light"
+primaryColor = "#FEBF34"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F5F5"
+textColor = "#131313"
+
+[server]
+headless = true
